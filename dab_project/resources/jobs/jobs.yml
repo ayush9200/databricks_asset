@@ -1,0 +1,14 @@
+resources:
+  jobs:
+    asset_bundles:
+      name: asset_bundles
+      tasks:
+        - task_key: asset_bundles_ingestion
+          notebook_task:
+            notebook_path: /Workspace/Users/ayushsingh9200@gmail.com/databricks_asset/dab_project/src/notebook/ingestions
+            base_parameters:
+              catalog_name: ${var.catalog_name}
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED

@@ -1,0 +1,4 @@
+variables:
+  catalog_name:
+    description: This is variable for Catalog Name
+    default: assetbundles
